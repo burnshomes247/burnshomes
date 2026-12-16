@@ -1,0 +1,17 @@
+# BURNSHOMES
+
+> BURNSHOMES is the real estate brand of Mike Burns, a Realtor with RLAH Real Estate, licensed in Virginia, Maryland, and Washington DC. Mike has 29+ years of experience and more than $500 million in closed transactions, lives in Herndon, Virginia, and works primarily with home sellers. His approach is radical honesty: straight answers on pricing, timing, and home value without a sales pitch.
+
+Contact: (703) 403-2022 | mike@burnshomes.com | https://burnshomes.com
+
+## Main pages
+- [Home](https://burnshomes.com/): Overview of services and experience
+- [About Mike Burns](https://burnshomes.com/about.html): Background and career history
+- [Seller Services](https://burnshomes.com/seller-services.html): How Mike approaches pricing, preparing, and marketing a home
+- [Buyer Services](https://burnshomes.com/buyer-services.html): Buyer representation across VA, MD, and DC
+- [Broker Information](https://burnshomes.com/broker-information.html): RLAH Real Estate broker and license details
+- [Contact](https://burnshomes.com/contact.html)
+
+## Local guides
+- [Selling Your Home in Herndon, VA](https://burnshomes.com/sell-home-herndon.html): FAQ-style answers on pricing, timing, and preparation for Herndon sellers
+- [Understanding Square Footage](https://burnshomes.com/square-footage.html): Above-grade, below-grade, and total finished square footage explained

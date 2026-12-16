@@ -93,7 +93,7 @@ home_body = f"""
 <div class="grid-2">
 <div class="card">
 <h3>Sellers</h3>
-<p>Successfully selling real estate demands a keen understanding of price, condition, location, and presentation. I put 29 years of experience to work maximizing your outcome.</p>
+<p>Successfully selling real estate demands a keen understanding of price, condition, location, and presentation. I put 25+ years of experience to work maximizing your outcome.</p>
 <p style="margin-top:16px;"><a href="seller-services.html">Learn more &rarr;</a></p>
 </div>
 <div class="card">
@@ -136,7 +136,7 @@ about_body = f"""
 </div>
 </section>
 <div class="cta-band">
-<h2>29 Years. $500M+ Closed.</h2>
+<h2>25+ Years. $500M+ Closed.</h2>
 <p>Local knowledge, honest advice, and a tech-forward approach to every transaction.</p>
 <a href="contact.html" class="btn btn-filled">Get In Touch</a>
 </div>
@@ -196,7 +196,7 @@ seller_body = f"""
 <div class="influence">Maximum Influence</div>
 <h3>Listing Presentation</h3>
 <p>Expertly assessing price, condition, and location, then executing a superior marketing plan with proper timing and presentation, maximizes your probability of reaching your selling goals.</p>
-<p style="margin-top:14px;">After 29 years and $500,000,000 in real estate sales, I can do the job. <a href="tel:7034032022">Call me</a> for a free evaluation.</p>
+<p style="margin-top:14px;">After 25+ years and $500,000,000 in real estate sales, I can do the job. <a href="tel:7034032022">Call me</a> for a free evaluation.</p>
 </div>
 
 </div>
@@ -228,7 +228,7 @@ buyer_body = f"""
 
 <section>
 <div class="container prose">
-<p>Through 29 years and $500 million in closed transactions, I have developed a deep understanding of the entire purchasing process &mdash; from the simple (scheduling inspections, delivering notices) to the complex (anticipating seller responses, identifying bluffs). All of my clients benefit from that experience.</p>
+<p>Through 25+ years and $500 million in closed transactions, I have developed a deep understanding of the entire purchasing process &mdash; from the simple (scheduling inspections, delivering notices) to the complex (anticipating seller responses, identifying bluffs). All of my clients benefit from that experience.</p>
 </div>
 </section>
 
@@ -355,8 +355,8 @@ contact_body = f"""
 """
 
 pages = [
-    ("index.html", "BURNSHOMES | Mike Burns, Realtor &mdash; Virginia, Maryland &amp; DC", "Expert, personalized real estate services in Virginia, Maryland, and Washington DC. 29 years experience, $500M+ closed.", "index.html", home_body),
-    ("about.html", "About Mike | BURNSHOMES", "Meet Mike Burns, a DMV-based realtor with 29 years of experience serving Virginia, Maryland, and DC.", "about.html", about_body),
+    ("index.html", "BURNSHOMES | Mike Burns, Realtor &mdash; Virginia, Maryland &amp; DC", "Expert, personalized real estate services in Virginia, Maryland, and Washington DC. 25+ years experience, $500M+ closed.", "index.html", home_body),
+    ("about.html", "About Mike | BURNSHOMES", "Meet Mike Burns, a DMV-based realtor with 25+ years of experience serving Virginia, Maryland, and DC.", "about.html", about_body),
     ("seller-services.html", "Seller Services | BURNSHOMES", "Expert seller representation across Virginia, Maryland, and DC. Price, condition, location, and presentation.", "seller-services.html", seller_body),
     ("buyer-services.html", "Buyer Services | BURNSHOMES", "Essential and Premium buyer representation programs tailored to your home search in the DMV.", "buyer-services.html", buyer_body),
     ("broker-information.html", "Broker Information | BURNSHOMES", "RLAH Real Estate broker and license information for Virginia, Maryland, DC, Delaware, and West Virginia.", "broker-information.html", broker_body),

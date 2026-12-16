@@ -80,7 +80,7 @@ home_body = f"""
 <section class="section-tight">
 <div class="container">
 <div class="stat-strip">
-<div class="stat"><div class="num">29+</div><div class="label">Years Experience</div></div>
+<div class="stat"><div class="num">25+</div><div class="label">Years Experience</div></div>
 <div class="stat"><div class="num">$500M+</div><div class="label">Closed Transactions</div></div>
 <div class="stat"><div class="num">VA &middot; MD &middot; DC</div><div class="label">Licensed In</div></div>
 </div>

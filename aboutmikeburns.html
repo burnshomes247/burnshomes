@@ -16,11 +16,19 @@ gtag('config', 'G-359RJ8YZZY');
 <link rel="stylesheet" href="style.css">
 <style>
 .headshot { display:block; width:200px; height:200px; object-fit:cover; border-radius:50%; border:3px solid var(--navy); margin:0 auto 30px; }
-.review-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+.intro { display:flex; align-items:center; gap:36px; }
+.intro .headshot { margin:0; flex:none; }
+.intro-text p { margin-bottom:14px; }
+.review-btns { display:flex; gap:14px; justify-content:flex-start; flex-wrap:wrap; margin-top:10px; }
 .review-btns a { display:inline-block; padding:12px 26px; border:1px solid var(--navy); color:var(--navy); text-decoration:none; font-size:12px; letter-spacing:2px; text-transform:uppercase; }
 .review-btns a:hover { background:var(--navy); color:var(--white); }
 .bigstat { text-align:center; font-size:30px; color:var(--navy); margin-bottom:4px; }
 .bigstat-sub { text-align:center; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:28px; }
+@media (max-width:640px) {
+.intro { flex-direction:column; text-align:center; gap:20px; }
+.intro .headshot { margin:0 auto; }
+.review-btns { justify-content:center; }
+}
 @media (max-width:560px) { .headshot { width:170px; height:170px; } .grid-2 { grid-template-columns:1fr; } .card h3 { text-align:center; } }
 </style>
 <script type="application/ld+json">
@@ -112,12 +120,16 @@ gtag('config', 'G-359RJ8YZZY');
 
 <section>
 <div class="container prose">
+<div class="intro">
 <img class="headshot" src="mike-burns-headshot-2.jpg" alt="Mike Burns, Realtor">
+<div class="intro-text">
 <p>Earning a stranger's trust is difficult. Real estate is a big deal, so trust should be hard to earn. I hope the information below is a good first step to earning yours.</p>
 <p>You can read what others say about working with me:</p>
 <div class="review-btns">
 <a href="https://www.google.com/maps/place/BURNSHOMES+Mike+Burns+Realtor+RE%2FMAX+Allegiance+Real+Estate+Consultant/@38.8968419,-77.1045481,17z/data=!3m1!5s0x89b7b67f6897041d:0xabb5de5e861653d5!4m8!3m7!1s0x89b7b67f6cf8035b:0xb4566950ce929b0c!8m2!3d38.8968419!4d-77.1019732!9m1!1b1!16s%2Fg%2F1tdyx7lt" target="_blank" rel="noopener">Google Reviews</a>
 <a href="https://www.zillow.com/profile/Michael%20Burns#reviews" target="_blank" rel="noopener">Zillow Reviews</a>
+</div>
+</div>
 </div>
 </div>
 </section>
